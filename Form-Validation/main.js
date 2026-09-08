@@ -46,13 +46,16 @@ eye.addEventListener('click', () => {
     if(Password.type === "password"){
         // it change password from dots to text 
         Password.type = "text";
-        eye.classList.remove('fa-eye');
-        eye.classList.add('fa-eye-slash');
+            eye.classList.remove('fa-eye-slash');
+        eye.classList.add('fa-eye');
+        
+    
 
 
     }else{
         Password.type = "password";
-        eye.classList.remove('fa-eye-slash');
-        eye.classList.add('fa-eye');
+            eye.classList.remove('fa-eye');
+        eye.classList.add('fa-eye-slash');
+    
     }
 });
